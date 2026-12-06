@@ -2,7 +2,7 @@ import { copyFileSync, existsSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-// Entry program for make.fun news-image-20261205 ("Saturday Ledger").
+// Entry program for make.fun news-image-20261205 ("Saturday Ledger v3").
 // The repo holds the finished 1024x1024 image, rendered from index.html;
 // this copies it byte-for-byte to the grader output path, so both grader
 // runs produce identical bytes.
